@@ -177,21 +177,21 @@ def train_and_save_optimized_cnn(model, train_generator, val_generator, save_pat
     )
     
     # Plot training curves for the optimized model
-    plt.figure(figsize=(10, 4))
-    plt.subplot(1, 2, 1)
-    plt.plot(history.history['loss'], label='train loss')
-    plt.plot(history.history['val_loss'], label='val loss')
-    plt.legend()
-    plt.title('Optimized CNN Loss')
+    # plt.figure(figsize=(10, 4))
+    # plt.subplot(1, 2, 1)
+    # plt.plot(history.history['loss'], label='train loss')
+    # plt.plot(history.history['val_loss'], label='val loss')
+    # plt.legend()
+    # plt.title('Optimized CNN Loss')
 
-    plt.subplot(1, 2, 2)
-    plt.plot(history.history['accuracy'], label='train acc')
-    plt.plot(history.history['val_accuracy'], label='val acc')
-    plt.legend()
-    plt.title('Optimized CNN Accuracy')
+    # plt.subplot(1, 2, 2)
+    # plt.plot(history.history['accuracy'], label='train acc')
+    # plt.plot(history.history['val_accuracy'], label='val acc')
+    # plt.legend()
+    # plt.title('Optimized CNN Accuracy')
     
-    # Save the plot instead of plt.show()
-    plt.savefig(os.path.join(os.path.dirname(save_path), 'optimized_cnn_training_curves.png'))
+    # # Save the plot instead of plt.show()
+    # plt.savefig(os.path.join(os.path.dirname(save_path), 'optimized_cnn_training_curves.png'))
     
     model.save(save_path)
     return history

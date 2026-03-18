@@ -228,21 +228,21 @@ class BrainTumorClassifierPipeline:
         )
         
         # Plot training curves for the optimized model
-        plt.figure(figsize=(10, 4))
-        plt.subplot(1, 2, 1)
-        plt.plot(history.history['loss'], label='train loss')
-        plt.plot(history.history['val_loss'], label='val loss')
-        plt.legend()
-        plt.title('Optimized CNN Loss')
+        # plt.figure(figsize=(10, 4))
+        # plt.subplot(1, 2, 1)
+        # plt.plot(history.history['loss'], label='train loss')
+        # plt.plot(history.history['val_loss'], label='val loss')
+        # plt.legend()
+        # plt.title('Optimized CNN Loss')
 
-        plt.subplot(1, 2, 2)
-        plt.plot(history.history['accuracy'], label='train acc')
-        plt.plot(history.history['val_accuracy'], label='val acc')
-        plt.legend()
-        plt.title('Optimized CNN Accuracy')
+        # plt.subplot(1, 2, 2)
+        # plt.plot(history.history['accuracy'], label='train acc')
+        # plt.plot(history.history['val_accuracy'], label='val acc')
+        # plt.legend()
+        # plt.title('Optimized CNN Accuracy')
         
-        plt.savefig(os.path.join(self.model_dir, 'optimized_cnn_training_curves.png'))
-        plt.close() # Free up memory
+        # plt.savefig(os.path.join(self.model_dir, 'optimized_cnn_training_curves.png'))
+        # plt.close() # Free up memory
         
         self.optimized_cnn.save(save_path)
         return history

@@ -1,8 +1,6 @@
 from fastapi import FastAPI, UploadFile, File
-import joblib
 import numpy as np
 from fastapi import Body
-from sklearn.cluster import DBSCAN
 from tensorflow.keras.models import load_model
 from PIL import Image
 import io
